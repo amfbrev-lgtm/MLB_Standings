@@ -2,7 +2,7 @@ name: Daily MLB AL East Standings Update
 
 on:
   schedule:
-    - cron: '30 5 * * *'      # Runs at 5:30 AM UTC every day
+    - cron: '17 7 * * *'      # Runs at 7:17 AM UTC every day
   workflow_dispatch:         # Allows you to run it manually
 
 jobs:
